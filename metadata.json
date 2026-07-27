@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Forum",
+  "description": "Next-generation community platform combining social feeds, community hubs, nested discussions, live messaging, moderation, admin panel, and i18n.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
